@@ -17,13 +17,13 @@ Applications that use the codec can add `src` to their unit search path. The CLI
 
 ## DPM package
 
-The [package specification](../Ansidium.Lzma2.dspec) includes the Pascal units and include files for both Windows targets. DPM uses `13.0` as the compiler identifier for Delphi 13.2. The package version for the `v26.06` release is `26.6.0`.
+The [package specification](../Lzma2.Delphi.dspec) includes the Pascal units and include files for both Windows targets. DPM uses `13.0` as the compiler identifier for Delphi 13.2. The package version for the `v26.06` release is `26.6.0`.
 
 ```powershell
-dpm pack .\Ansidium.Lzma2.dspec '-o=.\build\dpm'
+dpm pack .\Lzma2.Delphi.dspec '-o=.\build\dpm'
 ```
 
-`dpm pack` produces one `.dpkg` for both platforms. To test it before publishing, substitute its file path for `Ansidium.Lzma2` in the [installation command](../README.md#delphi-api). If your regular DPM profile has already installed the gallery-signed package, use a fresh test profile for the unsigned local build. DPM remembers the repository signature across installations.
+`dpm pack` produces one `.dpkg` for both platforms. To test it before publishing, substitute its file path for `Lzma2.Delphi` in the [installation command](../README.md#delphi-api). If your regular DPM profile has already installed the gallery-signed package, use a fresh test profile for the unsigned local build. DPM remembers the repository signature across installations.
 
 For each new release, update `metadata.version` and `metadata.repositoryCommit` together. Publish the tested file with `dpm push <file.dpkg> -source=DPM` using the gallery's `DPM_API_KEY` environment variable.
 

@@ -1,6 +1,6 @@
-# LZMA2 Delphi
+# Lzma2
 
-A pure Delphi port of [LZMA SDK 26.06](https://github.com/ip7z/7zip/releases/tag/26.06) for Windows x86 and x64. Use the `TLzma2` stream API in a Delphi project, or run the command-line tool and VCL application from [GitHub Releases](https://github.com/ansidium/lzma2-delphi/releases).
+Lzma2 is a native Delphi implementation of LZMA2 and LZMA for Windows x86 and x64, based on [LZMA SDK 26.06](https://github.com/ip7z/7zip/releases/tag/26.06). Use the `TLzma2` stream API in a Delphi project, or run the command-line tool and VCL application from [GitHub Releases](https://github.com/ansidium/lzma2-delphi/releases).
 
 | Format | Support |
 | --- | --- |
@@ -15,7 +15,7 @@ The 7z reader supports a subset of the 7z format. See [format limits](docs/relea
 
 Unzip the package for your architecture. `Lzma2_GUI.exe` opens the compression, extraction, and benchmark interface. `Lzma2.exe` runs from a terminal.
 
-![LZMA2 Delphi ready to compress a sample file into a 7z archive on Windows](assets/screenshots/compression.png)
+![Lzma2 ready to compress a sample file into a 7z archive on Windows](assets/screenshots/compression.png)
 
 ```powershell
 .\Lzma2.exe a data.xz data.bin -txz -mx=1 -mmt=4 -mcheck=crc64
@@ -27,10 +27,10 @@ Run `.\Lzma2.exe --help` for switches and `.\Lzma2.exe --version` for build deta
 
 ## Delphi API
 
-Install the library from [DPM Gallery](https://delphi.dev/packages/Ansidium.Lzma2). From the folder containing your Delphi 13.2 Win32 or Win64 project, run the following command with your project filename.
+Install Lzma2 from [DPM Gallery](https://delphi.dev/packages/Lzma2.Delphi). From the folder containing your Delphi 13.2 Win32 or Win64 project, run the following command with your project filename.
 
 ```powershell
-dpm install Ansidium.Lzma2 MyProject.dproj '-compiler=13.0'
+dpm install Lzma2.Delphi MyProject.dproj '-compiler=13.0'
 ```
 
 If you use a source checkout, add `src` to the project's unit search path. Import `Lzma.Api` and `Lzma.Types`, then pass your streams to `TLzma2`.
