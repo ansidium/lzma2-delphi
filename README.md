@@ -27,7 +27,13 @@ Run `.\Lzma2.exe --help` for switches and `.\Lzma2.exe --version` for build deta
 
 ## Delphi API
 
-Add `src` to the project's unit search path. Import `Lzma.Api` and `Lzma.Types`, then pass your streams to `TLzma2`.
+Install the library from [DPM Gallery](https://delphi.dev/packages/Ansidium.Lzma2). From the folder containing your Delphi 13.2 Win32 or Win64 project, run the following command with your project filename.
+
+```powershell
+dpm install Ansidium.Lzma2 MyProject.dproj '-compiler=13.0'
+```
+
+If you use a source checkout, add `src` to the project's unit search path. Import `Lzma.Api` and `Lzma.Types`, then pass your streams to `TLzma2`.
 
 ```pascal
 Options := TLzma2.XzOptions(1, 4, lzCheckCrc64);

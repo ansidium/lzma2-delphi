@@ -15,6 +15,16 @@ Choose a fresh output directory for each build. Use `-Target CLI` or `-Target GU
 
 Applications that use the codec can add `src` to their unit search path. The CLI and GUI link the Delphi codec into the executables.
 
+## DPM package
+
+The [package specification](../Ansidium.Lzma2.dspec) includes the Pascal units and include files for both Windows targets. DPM uses `13.0` as the compiler identifier for Delphi 13.2. The package version for the `v26.06` release is `26.6.0`.
+
+```powershell
+dpm pack .\Ansidium.Lzma2.dspec '-o=.\build\dpm'
+```
+
+`dpm pack` produces one `.dpkg` for both platforms. To test it before publishing, pass its file path to `dpm install` in place of `Ansidium.Lzma2` in the [installation command](../README.md#delphi-api). For each new release, update `metadata.version` and `metadata.repositoryCommit` together. Publish the tested file with `dpm push <file.dpkg> -source=DPM` using the gallery's `DPM_API_KEY` environment variable.
+
 ## Tests
 
 ```powershell

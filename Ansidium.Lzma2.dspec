@@ -1,0 +1,28 @@
+min dpm client version: 1.0.0
+metadata:
+  id: Ansidium.Lzma2
+  version: 26.6.0
+  description: Native Delphi stream compression and decompression for LZMA, LZMA2, XZ and 7z on Windows.
+  authors: [ansidium]
+  license: MIT
+  projectUrl: https://github.com/ansidium/lzma2-delphi
+  repositoryUrl: https://github.com/ansidium/lzma2-delphi.git
+  repositoryType: git
+  repositoryCommit: 6d18e9b11400060d9631a8da26489c32b9b375e3
+  readme: docs/api.md
+  tags: [compression, lzma, lzma2, xz, 7z]
+
+targetPlatforms:
+  - compiler: 13.0
+    platforms: [Win32, Win64]
+    template: default
+
+templates:
+  - name: default
+    source:
+      - src: ./src/*.pas
+        dest: src
+      - src: ./src/*.inc
+        dest: src
+      - src: ./LICENSE
+      - src: ./THIRD-PARTY-NOTICES.md
