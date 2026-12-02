@@ -23,7 +23,9 @@ The [package specification](../Ansidium.Lzma2.dspec) includes the Pascal units a
 dpm pack .\Ansidium.Lzma2.dspec '-o=.\build\dpm'
 ```
 
-`dpm pack` produces one `.dpkg` for both platforms. To test it before publishing, pass its file path to `dpm install` in place of `Ansidium.Lzma2` in the [installation command](../README.md#delphi-api). For each new release, update `metadata.version` and `metadata.repositoryCommit` together. Publish the tested file with `dpm push <file.dpkg> -source=DPM` using the gallery's `DPM_API_KEY` environment variable.
+`dpm pack` produces one `.dpkg` for both platforms. To test it before publishing, substitute its file path for `Ansidium.Lzma2` in the [installation command](../README.md#delphi-api). If your regular DPM profile has already installed the gallery-signed package, use a fresh test profile for the unsigned local build. DPM remembers the repository signature across installations.
+
+For each new release, update `metadata.version` and `metadata.repositoryCommit` together. Publish the tested file with `dpm push <file.dpkg> -source=DPM` using the gallery's `DPM_API_KEY` environment variable.
 
 ## Tests
 
